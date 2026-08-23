@@ -23,5 +23,3 @@ git clone [https://github.com/uteubaeverasil.ops/citp.git](https://github.com/ut
 cd citp
 gcc -O2 citp-arm64.c -o citp
 ```
-
-Or you can download the binary from github for arm64 * will be released soon for x86_64!*
